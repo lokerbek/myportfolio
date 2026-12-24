@@ -1,77 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Portfolio</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Almat Kobeibek, data and BI analysis</title>
+  <meta name="description" content="Portfolio of Almat Kobeibek, a Big Data Analysis student in Astana: Python and Power BI projects, experience and contacts.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme.js"></script>
 </head>
 <body>
-<div class="theme-buttons">
-  <button id="colorBtn" title="Toggle Theme">🌙</button>
-  <button id="audioBtn" title="Play Sound">🔊</button>
-</div>
+<a class="skip-link" href="#projects">Skip to projects</a>
 
-<header class="bg-light py-4">
-  <div class="container">
-    <div class="row align-items-center text-center text-md-start">
-      <div class="col-md-8 mb-3 mb-md-0">
-        <h1 class="display-5 fw-bold">Almat Kobeibek</h1>
-        <p class="lead mb-0">Web Developer | Someone | Creative Enthusiast</p>
-      </div>
-      <div class="col-md-4 text-md-end">
-        <img src="img/ima.jpg" alt="Avatar" class="rounded-circle img-thumbnail" style="width: 120px; height: 120px; object-fit: cover;" />
-      </div>
-    </div>
+<header class="hero">
+  <picture>
+    <source media="(max-width: 40rem)" srcset="assets/img/hero-mobile.webp">
+    <img src="assets/img/hero.webp" width="2036" height="1330" alt="Almat standing in sunlight with his arms stretched wide" fetchpriority="high">
+  </picture>
+  <div class="site-header">
+    <nav class="site-nav" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle>Dark theme</button>
   </div>
+  <h1>Almat Kobeibek</h1>
 </header>
 
-<main class="container my-5">
-  <div class="row g-4">
-    <div class="col-md-6 col-lg-3">
-      <div class="card h-100 shadow-sm">
-        <div class="card-body d-flex flex-column">
-          <h2 class="card-title fs-4">About</h2>
-          <p class="card-text flex-grow-1">Discover more about who I am, my journey, and what drives me. Highlights include my background, personal info, and a snapshot of my skills.</p>
-          <a href="about.html" class="btn btn-primary mt-2">Learn more</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-6 col-lg-3">
-      <div class="card h-100 shadow-sm">
-        <div class="card-body d-flex flex-column">
-          <h2 class="card-title fs-4">Projects</h2>
-          <p class="card-text flex-grow-1">Explore some of the projects I've worked on — from genius ideas to creative digital concepts.</p>
-          <a href="portfolio.html" class="btn btn-primary mt-2">View Projects</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-6 col-lg-3">
-      <div class="card h-100 shadow-sm">
-        <div class="card-body d-flex flex-column">
-          <h2 class="card-title fs-4">Resume</h2>
-          <p class="card-text flex-grow-1">Get a quick overview of my academic background, professional experience, and certifications.</p>
-          <a href="resume.html" class="btn btn-primary mt-2">View Resume</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="col-md-6 col-lg-3">
-      <div class="card h-100 shadow-sm">
-        <div class="card-body d-flex flex-column">
-          <h2 class="card-title fs-4">Contact</h2>
-          <p class="card-text flex-grow-1">Let's connect! Use the contact info or check out my social media links to reach out.</p>
-          <a href="contact.html" class="btn btn-primary mt-2">Contact Me</a>
-        </div>
-      </div>
+<main>
+  <div class="intro">
+    <p>I study Big Data Analysis in Astana and turn raw tables into reports people can read. I’m looking for an internship or a junior role in data or BI analysis.</p>
+    <div class="intro__actions">
+      <a class="button" href="#projects">See projects</a>
+      <a class="button button--quiet" href="resume.html">Open resume</a>
     </div>
   </div>
+
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <figure>
+        <img src="assets/img/financial-statistics-dax.webp" width="1400" height="788" loading="lazy" alt="Report page with six sales metrics, a monthly line chart, a map, a bar chart by product and a pie chart by segment">
+        <figcaption>Financial statistics report, redrawn from the Power BI file</figcaption>
+      </figure>
+      <div class="project__text">
+        <h3>Power BI course exercises</h3>
+        <p>Twelve small reports, each practising one skill. In this one, six DAX measures describe how sales are distributed: the mean is almost five times the median, so a few large deals pull the average up.</p>
+        <p class="project__tools">Power BI, DAX, Power Query, data modelling</p>
+        <a class="button" href="https://github.com/lokerbek/Power-BI-projects">View on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project project--flip">
+      <div class="brief">
+        <h4>What I calculated</h4>
+        <ul>
+          <li>Total revenue</li>
+          <li>Revenue across 10 offices</li>
+          <li>Top 10 products</li>
+          <li>Repair frequency by machine</li>
+          <li>Average repair time</li>
+          <li>Products below minimum stock</li>
+        </ul>
+        <p>The company provided a synthetic training dataset, so these are not real sales figures.</p>
+      </div>
+      <div class="project__text">
+        <h3>Vending machine analysis</h3>
+        <p>My internship project at VBox. I cleaned and joined 11 linked tables covering machines, offices, products, stock, sales, payments and repairs, then calculated the key metrics and wrote a report with charts.</p>
+        <p class="project__tools">Python, pandas, Matplotlib, Jupyter</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="section section--tint" id="experience">
+    <h2>Experience</h2>
+
+    <article class="job">
+      <p class="job__dates">June to July 2026</p>
+      <div class="job__body">
+        <h3>Data analyst intern, VBox</h3>
+        <p>Four-week university placement. Data cleaning, metrics and charts in Python. Graded 99 out of 100.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <p class="job__dates">June 2025 to now</p>
+      <div class="job__body">
+        <h3>Sales assistant and cashier, H&amp;M</h3>
+        <p>I help customers, open and close the till, prepare daily cash reports and receive deliveries. I have trained 6 new colleagues.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <p class="job__dates">March to July 2024</p>
+      <div class="job__body">
+        <h3>Tutor and group coordinator, Damu Education</h3>
+        <p>Kept attendance and progress records, prepared reports and worked on study plans in Taraz.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About</h2>
+    <div class="about">
+      <div class="about__lead">
+        <p>I’m in the 2024–2027 Big Data Analysis programme at Astana IT University. My strongest courses so far are Information Retrieval and Data Mining (99), Bioinformatics (95) and Deep Learning (93).</p>
+        <p>I also work in a busy H&amp;M store, so I’m used to staying calm and explaining things clearly to all kinds of people.</p>
+        <p>Outside of work: indie rock, post-punk, shoegaze and psychology.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Data</dt><dd>Python, pandas, NumPy, SciPy, scikit-learn, Jupyter</dd></div>
+        <div><dt>Charts and BI</dt><dd>Power BI, Matplotlib, Seaborn</dd></div>
+        <div><dt>Databases</dt><dd>PostgreSQL, MySQL</dd></div>
+        <div><dt>Web</dt><dd>HTML, CSS, JavaScript</dd></div>
+        <div><dt>Languages</dt><dd>Kazakh (native), Russian (C1), English (B1)</dd></div>
+        <div><dt>Badges</dt><dd>Python Essentials 1 and IT Essentials (Cisco), Prompt Design in Vertex AI and Inspect Rich Documents with Gemini (Google Cloud), Overview of AI and Search and AI (Huawei)</dd></div>
+      </dl>
+    </div>
+  </section>
 </main>
 
-<script src="js/script.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<footer class="section contact" id="contact">
+  <h2>Contact</h2>
+  <a class="contact__email" href="mailto:kobeibekalmat@gmail.com">kobeibekalmat@gmail.com</a>
+  <div class="contact__row">
+    <button class="button" type="button" data-copy="kobeibekalmat@gmail.com" aria-live="polite">Copy email</button>
+    <a href="https://t.me/lokerbek">Telegram</a>
+    <a href="https://github.com/lokerbek">GitHub</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
