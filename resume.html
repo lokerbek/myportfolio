@@ -1,91 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Resume</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
-  <link rel="stylesheet" href="css/style.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume of Almat Kobeibek</title>
+  <meta name="description" content="Resume of Almat Kobeibek, a Big Data Analysis student looking for a data or BI analyst internship in Astana.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/theme.js"></script>
 </head>
 <body>
-  <div class="theme-buttons">
-    <button id="colorBtn" title="Toggle Theme">🌙</button>
-    <button id="audioBtn" title="Play Sound">🔊</button>
+<header class="site-header no-print">
+  <a class="home-link" href="index.html">Back to portfolio</a>
+  <button class="theme-toggle" type="button" data-theme-toggle>Dark theme</button>
+</header>
+
+<main class="resume">
+  <div class="resume__head">
+    <div>
+      <h1>Almat Kobeibek</h1>
+      <p class="resume__role">Data and BI analyst, internship or junior role. Astana, Kazakhstan</p>
+      <p class="resume__links">
+        <a href="mailto:kobeibekalmat@gmail.com">kobeibekalmat@gmail.com</a>
+        <a href="https://t.me/lokerbek">t.me/lokerbek</a>
+        <a href="https://github.com/lokerbek">github.com/lokerbek</a>
+      </p>
+    </div>
+    <button class="button no-print" type="button" data-print>Print or save as PDF</button>
   </div>
-  <header class="text-center py-4 bg-light">
-    <h1 id="name-title">My Resume</h1>
-    <nav>
-      <ul class="nav justify-content-center">
-        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-        <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
-        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-        <li class="nav-item"><a href="resume.html" class="nav-link active">Resume</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main class="container my-5">
-    <div class="row g-4">
-      <div class="col-md-4">
-        <section class="card p-3 shadow-sm h-100">
-          <h2 class="fs-4">Education</h2>
-          <ul>
-            <li><strong>Damu Education</strong><br/>Additional Education, 2023–2024</li>
-            <li><strong>№3 Lyceum Taraz</strong><br/>School, 2012–2024</li>
-            <li><strong>Astana IT University</strong><br/>BSc in Big Data Analysis, 2024–Now</li>
-          </ul>
-        </section>
-      </div>
 
-      <div class="col-md-4">
-        <section class="card p-3 shadow-sm h-100">
-          <h2 class="fs-4">Certificates</h2>
-          <ul>
-            <li>HTML & CSS Fundamentals</li>
-            <li>Think Again 2, 3, 4(Coursera)</li>
-            <li>FL Studio Pro Techniques</li>
-            <li>Letter of gratitude from the Rector</li>
-            <li>The quietest person in school</li>
-            <li>Mind Games' Best Runner</li>
-          </ul>
-        </section>
+  <section>
+    <h2>Experience</h2>
+    <div class="resume__items">
+      <div>
+        <h3>Data analyst intern, VBox (Sheksiz Orta LLP)</h3>
+        <p class="resume__when">8 June to 4 July 2026, university placement, graded 99/100</p>
+        <ul>
+          <li>Cleaned and joined 11 linked CSV tables in pandas: types, dates, merges by key.</li>
+          <li>Calculated revenue in total and by 10 offices, top 10 products, repair frequency, average repair time and low-stock products.</li>
+          <li>Built charts in Matplotlib and wrote the final report. The dataset was synthetic.</li>
+        </ul>
       </div>
-
-      <div class="col-md-4">
-        <section class="card p-3 shadow-sm h-100">
-          <h2 class="fs-4">Scientific Work</h2>
-          <ul>
-            <li>Research of informatics in Kazakhstan (2000–2020)</li>
-            <li>Searching for the meaning of life</li>
-            <li>How to ask the right questions to circumvent societal norms</li>
-            <li>How to properly set the promt to bypass AI rules</li>
-            <li>A collection of Absurd Thoughts</li>
-          </ul>
-        </section>
+      <div>
+        <h3>Sales assistant and cashier, H&amp;M</h3>
+        <p class="resume__when">June 2025 to now</p>
+        <ul>
+          <li>Trained 6 new colleagues.</li>
+          <li>Open and close the till, process returns, prepare daily cash reports and count the safe weekly.</li>
+          <li>Advise customers, receive deliveries and restock the floor.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tutor and group coordinator, Damu Education, Taraz</h3>
+        <p class="resume__when">March to July 2024</p>
+        <ul>
+          <li>Kept attendance and progress records, prepared reports and worked on study plans.</li>
+        </ul>
       </div>
     </div>
-    <div id="quote-box" style="text-align: center; font-style: italic; margin-top: 20px;">
-    <p>Searching for the meaning of life...</p>
-    </div>
-  </main>
+  </section>
 
-  <script>
-  fetch('https://api.allorigins.win/get?url=' + encodeURIComponent('https://zenquotes.io/api/random'))
-  .then(res => res.json())
-  .then(data => {
-    const parsed = JSON.parse(data.contents);
-    const quote = parsed[0].q;
-    const author = parsed[0].a;
-    document.getElementById('quote-box').innerHTML = `
-      <p>"${quote}"</p>
-      <p>— ${author}</p>
-    `;
-  })
-  .catch(err => {
-    console.error(err);
-    document.getElementById('quote-box').innerText = "Motivation Error 😭";
-  });
-</script>
-<script src="js/script.js"></script>
+  <section>
+    <h2>Education</h2>
+    <div class="resume__items">
+      <div>
+        <h3>Astana IT University, Big Data Analysis</h3>
+        <p class="resume__when">2024 to 2027</p>
+        <p>Information Retrieval and Data Mining 99, Bioinformatics 95, Deep Learning 93, Statistics and Data Science 2: 90</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="resume__items">
+      <div>
+        <h3><a href="https://github.com/lokerbek/Power-BI-projects">Power BI course exercises</a></h3>
+        <p>Twelve small reports practising DAX measures, data modelling, Power Query and visuals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div>
+      <p>Python (pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn), Jupyter</p>
+      <p>Power BI, DAX, Power Query, PostgreSQL, MySQL</p>
+      <p>HTML, CSS, JavaScript</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Badges</h2>
+    <div>
+      <p>Google Cloud: Inspect Rich Documents with Gemini Multimodality and Multimodal RAG (January 2026), Prompt Design in Vertex AI (December 2025)</p>
+      <p>Cisco Networking Academy: Python Essentials 1, IT Essentials (December 2025)</p>
+      <p>Huawei ICT Academy: Search and AI, Overview of AI (June 2025)</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>Kazakh (native), Russian (C1), English (B1)</p>
+  </section>
+</main>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
